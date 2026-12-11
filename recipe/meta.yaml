@@ -3,7 +3,7 @@
 
 package:
   name: r-sessioninfo
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: fe855e84941126c272d5a0ae39b14f1c92d7076550d7be627389d452b7d61bd4
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
